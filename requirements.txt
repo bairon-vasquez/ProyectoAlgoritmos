@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+POT>=0.9          # src/utils/emd.py — Earth Mover's Distance
+openpyxl>=3.1     # tests/PruebasIniciales.xlsx
+pytest>=8.0       # tests/
+sv-ttk>=2.5       # interfaz.py (opcional, tema dark)
+# pyspark>=3.4   # src/utils/spark_tpm.py (opcional, para N>=20)
